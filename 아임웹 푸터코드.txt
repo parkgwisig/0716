@@ -1,0 +1,25 @@
+<!-- ═══════════════════════════════════════════════ -->
+<!-- 하나로퀵물류 1588-4130 · 아임웹 푸터 코드 (Footer Code) -->
+<!-- 아임웹 관리자 > 사이트 관리 > SEO(또는 코드 삽입) > 푸터 코드 에 붙여넣기 -->
+<!-- 모든 페이지 </body> 위에 들어갑니다. (분석·상담·회사정보 안내용) -->
+<!-- ═══════════════════════════════════════════════ -->
+
+<!-- 1) 하단 회사정보 (모든 페이지 최하단 공통 노출) -->
+<div style="background:#0B2038;color:#8FA4BC;font-family:Pretendard,-apple-system,sans-serif;font-size:12.5px;line-height:1.9;text-align:center;padding:26px 18px;">
+  <div style="color:#fff;font-weight:800;font-size:15px;margin-bottom:6px;">1588-4130 하나로퀵물류</div>
+  오토바이퀵 · 다마스 · 라보 · 1톤 용달 · 화물 · 이사 · 심부름 · 24시간 연중무휴<br>
+  대표 박귀식 · 경기도 군포시 고산로 730 수성1차 201호 · 고객센터
+  <a href="tel:1588-4130" style="color:#FF9E7A;text-decoration:none;font-weight:700;">1588-4130</a><br>
+  사업자등록번호 123-24-23772 · 통신판매업 제2012-경기군포-0075 · 화물주선사업번호 제2014-10호<br>
+  <span style="color:#5E7590;">Copyright © 하나로퀵물류. All rights reserved.</span>
+</div>
+
+<!-- 2) 방문 분석(선택) — 구글 애널리틱스 사용 시 G-XXXX 부분만 교체하세요.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXX');
+</script>
+-->

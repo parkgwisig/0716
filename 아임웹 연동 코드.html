@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아임웹 연동 코드 · 하나로퀵물류 1588-4130</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:Pretendard,-apple-system,sans-serif; color:#16181F; background:#F2F1EC; line-height:1.7; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 22px; }
+  header { background:#0F2C4D; color:#fff; padding:34px 0 30px; }
+  h1 { font-size:26px; font-weight:800; margin:0 0 6px; letter-spacing:-.02em; }
+  header p { margin:0; color:#9DB4CE; font-size:14.5px; }
+  h2 { font-size:20px; font-weight:800; margin:34px 0 6px; letter-spacing:-.01em; color:#0F2C4D; }
+  h3 { font-size:15.5px; font-weight:800; margin:20px 0 6px; }
+  p, li { font-size:14.5px; color:#2C313C; }
+  .card { background:#fff; border:1px solid #E5E2D9; border-radius:16px; padding:22px 22px 20px; margin:14px 0; }
+  .badge { display:inline-block; font-size:12px; font-weight:800; padding:4px 11px; border-radius:100px; margin-bottom:10px; }
+  .rec { background:#E8F7EE; color:#1F8A4C; }
+  .mid { background:#FFF4E2; color:#B4791A; }
+  .adv { background:#EAE7F7; color:#5A4B8A; }
+  .codebox { position:relative; background:#0E1726; border-radius:12px; margin:10px 0 4px; }
+  pre { margin:0; padding:16px 16px; overflow:auto; font-family:ui-monospace,Menlo,monospace; font-size:12.5px; line-height:1.7; color:#D6E2F0; white-space:pre; }
+  .cp { position:absolute; top:10px; right:10px; cursor:pointer; border:none; background:#1F8A5B; color:#fff; font-weight:800; font-size:12px; padding:7px 13px; border-radius:8px; font-family:inherit; }
+  .note { background:#FBF7E9; border:1px solid #ECE4C7; border-radius:12px; padding:14px 16px; font-size:13.5px; color:#6B5A22; margin:12px 0; }
+  .warn { background:#FDECE4; border:1px solid #F3C9B4; border-radius:12px; padding:14px 16px; font-size:13.5px; color:#9A3B15; margin:12px 0; }
+  ol, ul { padding-left:20px; }
+  li { margin:5px 0; }
+  code.inl { background:#EDEAE1; border-radius:5px; padding:1px 6px; font-family:ui-monospace,Menlo,monospace; font-size:12.5px; }
+  footer { color:#8A8577; font-size:12.5px; text-align:center; padding:30px 0 40px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>아임웹(Imweb) 연동 코드</h1>
+    <p>하나로퀵물류 1588-4130 · 붙여넣기용 코드 3종 + 설정 안내</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="warn">
+    <strong>먼저 꼭 아셔야 할 원리</strong><br>
+    아임웹은 외부에서 페이지 내용을 밀어넣는 공개 API가 없습니다. 대신 아임웹 페이지의 <strong>&ldquo;코드 삽입(HTML)&rdquo; 블록</strong>에 아래 코드를 넣으면, 이 사이트의 콘텐츠·관리자 편집(Firebase 저장분)이 아임웹 안에서도 그대로 보이게 만들 수 있습니다. 세 가지 방법 중 <strong>옵션 A(iframe)</strong>가 가장 간단하고 실시간 반영이 확실합니다.
+  </div>
+
+  <!-- 옵션 A -->
+  <h2>옵션 A · iframe 삽입 <span style="font-size:13px;color:#1F8A4C;">(권장 · 실시간 반영)</span></h2>
+  <div class="card">
+    <span class="badge rec">가장 간단</span>
+    <p>이 사이트를 자체 도메인/호스팅에 올린 뒤, 아임웹 페이지에 <strong>&ldquo;코드 삽입&rdquo; 블록</strong>을 추가하고 아래를 붙여넣으세요. 관리자가 편집·등록한 내용이 <strong>즉시 아임웹 안에서도</strong> 보입니다.</p>
+    <div class="codebox">
+      <button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div style="width:100%;max-width:1180px;margin:0 auto;"&gt;
+  &lt;iframe
+    src="https://1588-4130.com/index.html"
+    title="하나로퀵물류 1588-4130"
+    loading="lazy"
+    style="width:100%;height:100vh;min-height:900px;border:0;display:block;"&gt;
+  &lt;/iframe&gt;
+&lt;/div&gt;</pre>
+    </div>
+    <p style="margin:10px 0 0;font-size:13px;color:#6B7080;"><code class="inl">src</code>를 연결할 페이지로 바꾸세요: <code class="inl">index.html</code>(홈) · <code class="inl">quick.html</code> · <code class="inl">yongdal.html</code> · <code class="inl">blog.html</code></p>
+    <div class="note">iframe 안에서 관리자 로그인(구글/문자)·편집·이미지 추가가 그대로 작동하고, 저장하면 Firebase를 통해 모든 방문자(아임웹 포함)에게 반영됩니다.</div>
+  </div>
+
+  <!-- 옵션 B -->
+  <h2>옵션 B · Firebase 콘텐츠 동기화 위젯 <span style="font-size:13px;color:#B4791A;">(특정 섹션만)</span></h2>
+  <div class="card">
+    <span class="badge mid">부분 연동</span>
+    <p>아임웹 페이지의 특정 위치에만 이 사이트의 콘텐츠를 실시간으로 얹고 싶을 때 사용합니다. 관리자가 편집→등록한 내용(Firebase에 저장된 페이지)을 읽어와 표시합니다.</p>
+    <div class="codebox">
+      <button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div id="hq-live"&gt;불러오는 중…&lt;/div&gt;
+&lt;script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"&gt;&lt;/script&gt;
+&lt;script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+(function () {
+  // ▼ Firebase 콘솔에서 복사한 값으로 교체
+  var cfg = {
+    apiKey: "여기에_API_KEY",
+    authDomain: "여기에_PROJECT_ID.firebaseapp.com",
+    projectId: "여기에_PROJECT_ID",
+    storageBucket: "여기에_PROJECT_ID.appspot.com",
+    messagingSenderId: "여기에_SENDER_ID",
+    appId: "여기에_APP_ID"
+  };
+  var PAGE = "index.html"; // 동기화할 페이지 키
+
+  if (!firebase.apps || !firebase.apps.length) firebase.initializeApp(cfg);
+  firebase.firestore().collection("pages").doc(PAGE).get()
+    .then(function (d) {
+      var el = document.getElementById("hq-live");
+      if (d.exists &amp;&amp; d.data().html) el.innerHTML = d.data().html;
+      else el.innerHTML = "&lt;p&gt;표시할 콘텐츠가 없습니다.&lt;/p&gt;";
+    })
+    .catch(function () {
+      document.getElementById("hq-live").innerHTML = "&lt;p&gt;콘텐츠를 불러오지 못했습니다.&lt;/p&gt;";
+    });
+})();
+&lt;/script&gt;</pre>
+    </div>
+    <div class="note">이 사이트의 <code class="inl">firebase-config.js</code>와 <strong>동일한 Firebase 값</strong>을 넣어야 같은 콘텐츠가 연동됩니다. 관리자가 이 사이트에서 편집·등록하면 아임웹 위젯도 자동으로 같은 내용을 보여줍니다.</div>
+  </div>
+
+  <!-- 옵션 C -->
+  <h2>옵션 C · 전체 페이지 코드 이식 <span style="font-size:13px;color:#5A4B8A;">(디자인만 옮기기)</span></h2>
+  <div class="card">
+    <span class="badge adv">고급</span>
+    <p>아임웹의 &ldquo;전체 HTML 편집&rdquo;(또는 코드 삽입) 가능한 요금제에서, 각 페이지의 <code class="inl">&lt;body&gt;</code> 내부 마크업과 <code class="inl">&lt;style&gt;</code>를 그대로 붙여넣어 디자인을 이식합니다. 단, 이 경우 편집·색인 기능(<code class="inl">admin.js</code>)과 Firebase 저장은 별도로 연결해야 하며, 아임웹 자체 편집기와는 동기화되지 않습니다.</p>
+    <ul>
+      <li>HTML: 각 페이지의 <code class="inl">&lt;body&gt;</code> ~ <code class="inl">&lt;/body&gt;</code> 내용</li>
+      <li>스크립트: <code class="inl">firebase-config.js</code>, <code class="inl">admin.js</code>를 아임웹에 함께 업로드/삽입</li>
+      <li>이미지: <code class="inl">uploads/</code> 파일을 아임웹 파일 관리자에 업로드 후 경로 교체</li>
+    </ul>
+  </div>
+
+  <!-- 페이지별 전체 삽입 코드 -->
+  <h2>페이지별 아임웹 삽입 코드 (전체)</h2>
+  <div class="card">
+    <span class="badge rec">바로 붙여넣기</span>
+    <p>아임웹에서 각 메뉴/페이지마다 <strong>&ldquo;코드 삽입&rdquo; 블록</strong>을 추가하고 해당 코드를 붙여넣으세요. (자체 도메인 <code class="inl">1588-4130.com</code> 기준 — 다른 주소면 <code class="inl">src</code>만 교체)</p>
+
+    <h3>① 홈 (메인)</h3>
+    <div class="codebox"><button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div style="width:100%;max-width:1180px;margin:0 auto;"&gt;
+  &lt;iframe src="https://1588-4130.com/index.html" title="하나로퀵물류 홈 1588-4130"
+    loading="lazy" style="width:100%;height:100vh;min-height:900px;border:0;display:block;"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</pre></div>
+
+    <h3>② 오토바이퀵</h3>
+    <div class="codebox"><button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div style="width:100%;max-width:1180px;margin:0 auto;"&gt;
+  &lt;iframe src="https://1588-4130.com/quick.html" title="오토바이 퀵서비스 1588-4130"
+    loading="lazy" style="width:100%;height:100vh;min-height:900px;border:0;display:block;"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</pre></div>
+
+    <h3>③ 다마스·라보·용달</h3>
+    <div class="codebox"><button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div style="width:100%;max-width:1180px;margin:0 auto;"&gt;
+  &lt;iframe src="https://1588-4130.com/yongdal.html" title="다마스 라보 용달 화물배송 1588-4130"
+    loading="lazy" style="width:100%;height:100vh;min-height:900px;border:0;display:block;"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</pre></div>
+
+    <h3>④ 블로그</h3>
+    <div class="codebox"><button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div style="width:100%;max-width:1180px;margin:0 auto;"&gt;
+  &lt;iframe src="https://1588-4130.com/blog.html" title="하나로퀵물류 블로그 1588-4130"
+    loading="lazy" style="width:100%;height:100vh;min-height:900px;border:0;display:block;"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</pre></div>
+
+    <h3>⑤ 종합 랜딩 (한 페이지 전체 · 광고용)</h3>
+    <div class="codebox"><button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;div style="width:100%;max-width:1180px;margin:0 auto;"&gt;
+  &lt;iframe src="https://1588-4130.com/하나로퀵 랜딩.dc.html" title="하나로퀵물류 랜딩 1588-4130"
+    loading="lazy" style="width:100%;height:100vh;min-height:1000px;border:0;display:block;"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</pre></div>
+
+    <div class="note">
+      <strong>iframe 높이 자동 맞춤(선택)</strong> — 페이지 길이에 맞춰 iframe 높이를 자동 조절하려면, 아래 스크립트를 각 코드 삽입 블록 <em>맨 아래</em>에 함께 넣으세요.
+    </div>
+    <div class="codebox"><button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;script&gt;
+(function () {
+  // 같은 도메인(1588-4130.com)에 올렸을 때만 자동 높이 조절이 동작합니다.
+  var f = document.currentScript.parentNode.querySelector('iframe');
+  function fit(){ try { f.style.height = f.contentWindow.document.body.scrollHeight + 'px'; } catch(e){} }
+  f.addEventListener('load', function(){ fit(); setInterval(fit, 1200); });
+})();
+&lt;/script&gt;</pre></div>
+  </div>
+
+  <!-- SEO 연동 -->
+  <h2>검색엔진(구글·네이버·다음/카카오) 연동</h2>
+  <div class="card">
+    <p>아임웹에 올린 뒤 <strong>실제 색인·노출</strong>을 위해 아임웹 관리자에서 아래를 설정하세요.</p>
+    <h3>1) 사이트 소유확인 메타태그</h3>
+    <p>아임웹 관리자 &gt; <strong>사이트 관리 &gt; SEO/검색엔진 최적화 &gt; 헤더 코드 삽입</strong>에 붙여넣기:</p>
+    <div class="codebox">
+      <button class="cp" onclick="cp(this)">복사</button>
+<pre>&lt;meta name="naver-site-verification" content="8a2453fe5112198eec537427d0fa76561de99d47"&gt;
+&lt;meta name="google-site-verification" content="여기에_구글_확인코드"&gt;
+&lt;meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"&gt;</pre>
+    </div>
+    <h3>2) 검색엔진 등록 · 사이트맵 제출</h3>
+    <ul>
+      <li><strong>네이버 서치어드바이저</strong> → 사이트 등록 → <code class="inl">sitemap.xml</code> 제출 → 웹페이지 수집 요청</li>
+      <li><strong>구글 서치콘솔</strong> → 속성 추가 → 사이트맵 제출 → URL 검사·색인 요청</li>
+      <li><strong>다음(카카오)</strong> → 다음 검색 등록에서 사이트 등록</li>
+      <li><strong>빙</strong> → 웹마스터도구 URL 제출(IndexNow)</li>
+    </ul>
+    <div class="note">아임웹 도메인을 쓰는 경우 <code class="inl">sitemap.xml</code>·<code class="inl">robots.txt</code>의 주소를 아임웹 실제 도메인으로 바꿔야 합니다.</div>
+  </div>
+
+  <div class="warn">
+    <strong>솔직한 한계</strong><br>
+    ① &ldquo;이 사이트에서 편집 → 아임웹 자체 페이지 자동 수정&rdquo;은 불가능합니다(아임웹은 자기 편집기로만 페이지를 바꿉니다). 위 옵션 A/B는 <strong>아임웹 안에 이 사이트 콘텐츠를 얹어</strong> 실시간 반영하는 방식입니다.<br>
+    ② 검색엔진 크롤링은 강제할 수 없고, 각 포털에 등록·제출해야 합니다. 자동 색인 제출은 서버 연동(Indexing API·IndexNow)이 필요합니다.
+  </div>
+
+</main>
+
+<footer>1588-4130 하나로퀵물류 · 아임웹 연동 코드 안내</footer>
+
+<script>
+function cp(btn){
+  var pre = btn.parentNode.querySelector('pre');
+  var t = pre.innerText;
+  function done(){ var o=btn.textContent; btn.textContent='복사됨 ✓'; btn.style.background='#0F2C4D'; setTimeout(function(){ btn.textContent=o; btn.style.background='#1F8A5B'; },1400); }
+  if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done,done); }
+  else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta); done(); }
+}
+</script>
+</body>
+</html>

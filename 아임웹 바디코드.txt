@@ -1,0 +1,29 @@
+<!-- ═══════════════════════════════════════════════ -->
+<!-- 하나로퀵물류 1588-4130 · 아임웹 바디 코드 (Body Code) -->
+<!-- 아임웹 관리자 > 사이트 관리 > SEO(또는 코드 삽입) > 바디 코드 에 붙여넣기 -->
+<!-- 모든 페이지 우측 하단에 '전화 접수' 플로팅 버튼이 항상 뜹니다. -->
+<!-- ═══════════════════════════════════════════════ -->
+
+<div id="hq-float" style="position:fixed;right:18px;bottom:20px;z-index:99999;display:flex;flex-direction:column;gap:10px;font-family:Pretendard,-apple-system,sans-serif;">
+
+  <!-- 온라인 접수 -->
+  <a href="https://1588-4130.aiquick.kr/" target="_blank" rel="noopener"
+     style="display:flex;align-items:center;gap:8px;background:#fff;color:#0F2C4D;border:1.5px solid #DBD8CF;text-decoration:none;font-weight:800;font-size:14px;padding:12px 16px;border-radius:100px;box-shadow:0 8px 22px rgba(0,0,0,.16);">
+    <span style="font-size:16px;">📝</span> 온라인 접수
+  </a>
+
+  <!-- 전화 접수 -->
+  <a href="tel:1588-4130"
+     style="display:flex;align-items:center;gap:9px;background:#FF5A1F;color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:14px 20px;border-radius:100px;box-shadow:0 10px 26px rgba(255,90,31,.4);">
+    <span style="font-size:18px;">📞</span> 1588-4130 전화 접수
+  </a>
+
+</div>
+
+<!-- 모바일에서 글자 조금 줄이기 -->
+<style>
+  @media (max-width:600px){
+    #hq-float a{font-size:13.5px;padding:11px 15px;}
+    #hq-float a[href^="tel"]{font-size:15px;}
+  }
+</style>

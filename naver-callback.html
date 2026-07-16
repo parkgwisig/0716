@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>네이버 로그인 처리 중…</title>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding-top:60px;color:#333;">
+로그인 처리 중입니다…
+<script src="https://static.nid.naver.com/js/naveridlogin_js_sdk_2.0.2.js"></script>
+<script src="social-config.js"></script>
+<script>
+  // 네이버 로그인 콜백 처리 — 팝업/리다이렉트로 돌아온 뒤 토큰을 부모창으로 전달
+  var naverLogin = new naver.LoginWithNaverId({
+    clientId: window.HQ_SOCIAL.NAVER_CLIENT_ID,
+    callbackUrl: window.HQ_SOCIAL.NAVER_CALLBACK,
+    isPopup: true,
+    callbackHandle: true
+  });
+  naverLogin.init();
+  window.addEventListener('load', function () {
+    naverLogin.getLoginStatus(function (status) {
+      if (status) {
+        var u = naverLogin.user;
+        var prof = { name: u.getName() || u.getNickName() || '', email: u.getEmail() || '', phone: (u.getMobile ? (u.getMobile() || '') : '') };
+        if (window.opener) {
+          window.opener.postMessage({ __hqNaver: true, prof: prof }, window.location.origin);
+          window.close();
+        }
+      }
+    });
+  });
+</script>
+</body>
+</html>

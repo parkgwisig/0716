@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 하나로퀵물류 RSS · 사이트주소: https://1588-4130.com (www 없음) -->
+<rss version="2.0">
+  <channel>
+    <title>1588-4130 하나로퀵물류 | 오토바이퀵·다마스·라보·용달 24시간 빠른배송</title>
+    <link>https://1588-4130.com/</link>
+    <description>오토바이퀵, 다마스, 라보, 1톤 용달, 이사, 전화심부름까지 단 하나의 번호 1588-4130. 연중무휴 24시간 전국 빠른배송 퀵서비스.</description>
+    <language>ko</language>
+    <lastBuildDate>Mon, 06 Jul 2026 00:00:00 +0900</lastBuildDate>
+
+    <!-- 랜딩페이지 1 · 메인(홈) -->
+    <item>
+      <title>하나로퀵물류 홈 - 전국 24시간 퀵서비스·용달·화물배송</title>
+      <link>https://1588-4130.com/</link>
+      <guid>https://1588-4130.com/</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0900</pubDate>
+      <description>오토바이퀵·다마스·라보·1톤 용달·이사·전화심부름. 실시간 견적, 위치추적, 100% 기사 실명제, 연중무휴 24시간 전국 배송. 대표전화 1588-4130.</description>
+    </item>
+
+    <!-- 랜딩페이지 2 · 오토바이퀵 -->
+    <item>
+      <title>오토바이 퀵서비스 - 긴급 서류배송·소형화물 30분 당일배송</title>
+      <link>https://1588-4130.com/quick.html</link>
+      <guid>https://1588-4130.com/quick.html</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0900</pubDate>
+      <description>계약서·법원서류·병원서류·샘플·약·열쇠 등 긴급 물품을 도심 최속으로 30분 당일배송. 실시간 견적·위치추적·기사 실명제, 연중무휴 24시간. 대표전화 1588-4130.</description>
+    </item>
+
+    <!-- 랜딩페이지 3 · 다마스·라보·용달 -->
+    <item>
+      <title>다마스·라보·1톤 용달 - 화물배송·이사·납품 당일 용달</title>
+      <link>https://1588-4130.com/yongdal.html</link>
+      <guid>https://1588-4130.com/yongdal.html</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0900</pubDate>
+      <description>가구·대형가전·건자재·파레트·매장 납품·소규모 이사까지 차량 크기 맞춤 배차. 실시간 견적·세금계산서 발급, 연중무휴 24시간 전국 배송. 대표전화 1588-4130.</description>
+    </item>
+
+    <!-- 랜딩페이지 4 · 블로그 -->
+    <item>
+      <title>하나로퀵물류 블로그 - 퀵서비스·용달·화물배송 정보와 후기</title>
+      <link>https://1588-4130.com/blog.html</link>
+      <guid>https://1588-4130.com/blog.html</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0900</pubDate>
+      <description>오토바이퀵·다마스·라보·용달·이사 관련 이용 팁, 요금 가이드, 실제 배송 후기. 대표전화 1588-4130.</description>
+    </item>
+
+  </channel>
+</rss>

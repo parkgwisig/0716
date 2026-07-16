@@ -1,0 +1,43 @@
+# robots.txt — 하나로퀵물류 1588-4130
+# 모든 검색로봇 전체 페이지·이미지 수집 허용 + 빠른 크롤링
+
+User-agent: *
+Allow: /
+Disallow:
+Crawl-delay: 0
+
+# ── 네이버 (NAVER) ──
+User-agent: Yeti
+Allow: /
+Disallow:
+Crawl-delay: 0
+
+User-agent: NaverBot
+Allow: /
+Disallow:
+Crawl-delay: 0
+
+# ── 구글 (Google) ──
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# ── 빙 (Bing) ──
+User-agent: bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: msnbot
+Allow: /
+
+# ── 다음카카오 (Daum) ──
+User-agent: Daumoa
+Allow: /
+
+User-agent: daumoa-image
+Allow: /
+
+Sitemap: https://1588-4130.com/sitemap.xml
+Sitemap: https://1588-4130.com/rss.xml

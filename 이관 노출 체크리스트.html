@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카페24 → 아임웹 이관 · 네이버 노출 유지 체크리스트 | 1588-4130</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Pretendard,-apple-system,sans-serif; color:#16181F; background:#F2F1EC; line-height:1.75; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 22px; }
+  header { background:#0F2C4D; color:#fff; padding:36px 0 30px; }
+  h1 { font-size:25px; font-weight:800; margin:0 0 6px; letter-spacing:-.02em; }
+  header p { margin:0; color:#9DB4CE; font-size:14.5px; }
+  h2 { font-size:20px; font-weight:800; margin:36px 0 4px; color:#0F2C4D; letter-spacing:-.01em; }
+  h3 { font-size:15.5px; font-weight:800; margin:18px 0 4px; }
+  p, li { font-size:14.5px; color:#2C313C; }
+  .card { background:#fff; border:1px solid #E5E2D9; border-radius:16px; padding:20px 22px; margin:14px 0; }
+  .step { display:flex; gap:13px; align-items:flex-start; padding:13px 0; border-bottom:1px solid #F0EDE5; }
+  .step:last-child { border-bottom:none; }
+  .num { flex:none; width:26px; height:26px; border-radius:50%; background:#FF5A1F; color:#fff; font-weight:800; font-size:13px; display:flex; align-items:center; justify-content:center; margin-top:2px; }
+  .risk { background:#FDECE4; border:1px solid #F3C9B4; border-radius:12px; padding:14px 16px; color:#9A3B15; font-size:13.8px; margin:12px 0; }
+  .ok { background:#E8F7EE; border:1px solid #BFE6CD; border-radius:12px; padding:14px 16px; color:#1F6B40; font-size:13.8px; margin:12px 0; }
+  .note { background:#FBF7E9; border:1px solid #ECE4C7; border-radius:12px; padding:14px 16px; color:#6B5A22; font-size:13.8px; margin:12px 0; }
+  code { background:#EDEAE1; border-radius:5px; padding:1px 6px; font-family:ui-monospace,Menlo,monospace; font-size:12.5px; }
+  table { width:100%; border-collapse:collapse; margin:10px 0; font-size:13.5px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid #EAE7DE; }
+  th { background:#F6F5F0; font-weight:800; }
+  ol, ul { padding-left:20px; } li { margin:5px 0; }
+  .chk { list-style:none; padding-left:0; }
+  .chk li { padding-left:26px; position:relative; margin:8px 0; }
+  .chk li::before { content:"☐"; position:absolute; left:0; font-size:16px; color:#FF5A1F; }
+  footer { color:#8A8577; font-size:12.5px; text-align:center; padding:30px 0 40px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>카페24 → 아임웹 이관 · 네이버 노출 유지 체크리스트</h1>
+    <p>1588-4130.com · 순위 하락을 막는 4대 필수 준비 + 재색인 절차</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="risk">
+    <strong>가장 큰 위험 = URL 주소 변경</strong><br>
+    이관하면 상품·게시글 주소 구조가 바뀝니다. 기존에 네이버·구글에 색인된 주소가 <strong>404(없는 페이지)</strong>가 되면 그동안 쌓은 노출·순위가 한 번에 사라집니다. 아래 4가지로 이 위험을 막습니다.
+  </div>
+
+  <h2>이관 전 — 4대 필수 준비</h2>
+  <div class="card">
+    <div class="step"><div class="num">1</div><div><strong>도메인 유지</strong><br><code>1588-4130.com</code>을 그대로 아임웹에 연결하세요. 도메인이 같아야 네이버가 쌓아온 사이트 신뢰도(C-RANK)가 유지됩니다. 새 도메인으로 바꾸면 사실상 신규 사이트로 재출발합니다.</div></div>
+    <div class="step"><div class="num">2</div><div><strong>기존 URL 전부 수집 → 301 매핑표 작성</strong><br>이관 전에 카페24의 색인된 URL을 모두 확보하고, 각 주소를 아임웹의 새 주소로 1:1 연결하는 표를 만듭니다. (아래 표 양식 사용)</div></div>
+    <div class="step"><div class="num">3</div><div><strong>301 영구 리다이렉트 설정</strong><br>기존 URL → 새 URL로 <strong>301</strong>을 걸어야 순위·색인이 새 페이지로 승계됩니다. <span style="color:#9A3B15;font-weight:700;">⚠ 아임웹은 개별 URL 301 설정 기능이 제한적</span>이므로, 이관 전 아임웹 고객센터에 "URL 리다이렉트(301) 지원 범위"를 반드시 확인하세요. 불가하면 최소한 주요 페이지만이라도 매핑합니다.</div></div>
+    <div class="step"><div class="num">4</div><div><strong>SEO 요소 재이식</strong><br>지금 페이지의 <code>title</code>·<code>description</code>·구조화데이터(FAQ·LocalBusiness)·내부링크가 아임웹 페이지에 그대로 들어가는지 확인. 아임웹 기본 템플릿엔 자동으로 안 들어가므로 <strong>페이지별 SEO 설정 + 헤더 코드 삽입</strong>으로 직접 넣어야 합니다.</div></div>
+  </div>
+
+  <h2>URL 301 매핑표 (양식)</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>기존(카페24) URL</th><th>새(아임웹) URL</th><th>301 완료</th></tr></thead>
+      <tbody>
+        <tr><td>/ (메인)</td><td>/</td><td>☐</td></tr>
+        <tr><td>/oto (오토바이퀵)</td><td>/quick</td><td>☐</td></tr>
+        <tr><td>/yongdal (다마스·용달)</td><td>/yongdal</td><td>☐</td></tr>
+        <tr><td>/board/... (게시글)</td><td>/blog/...</td><td>☐</td></tr>
+        <tr><td>… (색인된 전 URL)</td><td>…</td><td>☐</td></tr>
+      </tbody>
+    </table>
+    <p style="margin:8px 0 0;font-size:13px;color:#6B7080;">색인된 URL 확인법: 네이버/구글 검색창에 <code>site:1588-4130.com</code> 입력 → 노출되는 주소를 모두 표에 옮겨 적습니다.</p>
+  </div>
+
+  <h2>이관 직후 — 네이버 재색인 절차</h2>
+  <div class="card">
+    <ol>
+      <li><strong>네이버 서치어드바이저</strong> 접속 → 사이트 소유확인 재확인 (이관 후 확인 메타태그가 유지되는지 점검)</li>
+      <li><strong>사이트맵 재제출</strong> — 아임웹의 새 <code>sitemap.xml</code> 주소를 제출 (요청 → 사이트맵 제출)</li>
+      <li><strong>웹페이지 수집 요청</strong> — 주요 페이지(메인·퀵·용달·블로그) URL을 하나씩 수집 요청</li>
+      <li><strong>RSS 제출</strong> (있으면) → 블로그 갱신 신호 강화</li>
+      <li><strong>구글 서치콘솔</strong>에서도 동일하게 사이트맵 제출 + URL 검사 → 색인 요청</li>
+      <li>2~4주간 <strong>색인 현황·검색 노출</strong>을 모니터링하며 404·중복 오류를 잡습니다.</li>
+    </ol>
+  </div>
+
+  <h2>솔직한 결론</h2>
+  <div class="note">
+    <strong>지금 카페24에서 네이버 노출이 잘 되고 있다면, 이관은 그 순위를 위험에 빠뜨립니다.</strong> 이관의 이득(관리 편의)과 노출 하락 리스크를 저울질하세요. 꼭 이관한다면 위 4대 준비 없이는 진행하지 마세요.
+  </div>
+  <div class="ok">
+    <strong>랜딩페이지는 분리 운영을 권장합니다.</strong> 지금 만든 랜딩(하나로퀵 랜딩)은 쇼핑몰 CMS 안에 그대로 못 들어갑니다. 자체 호스팅에 별도로 올리면 쇼핑몰 이관과 무관하게 SEO가 온전히 유지됩니다. 아임웹에 iframe으로 넣는 방식은 네이버가 iframe 내부를 잘 색인하지 못해 노출에는 불리합니다.
+  </div>
+
+  <h2>최종 점검 체크리스트</h2>
+  <div class="card">
+    <ul class="chk">
+      <li>도메인 1588-4130.com 그대로 아임웹 연결</li>
+      <li>색인된 전 URL 수집 (site: 검색)</li>
+      <li>301 매핑표 작성 + 아임웹 301 지원범위 확인</li>
+      <li>title·description·구조화데이터·내부링크 재이식</li>
+      <li>소유확인 메타태그 유지 확인</li>
+      <li>새 sitemap.xml·robots.txt 주소 교체 후 제출</li>
+      <li>네이버·구글 수집(색인) 요청</li>
+      <li>이관 후 2~4주 404·노출 모니터링</li>
+      <li>랜딩페이지는 별도 호스팅으로 분리 운영</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>1588-4130 하나로퀵물류 · 이관 시 네이버 노출 유지 가이드</footer>
+</body>
+</html>

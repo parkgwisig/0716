@@ -1,0 +1,56 @@
+<!-- ═══════════════════════════════════════════════ -->
+<!-- 하나로퀵물류 1588-4130 · 아임웹 헤더 코드 (Header Code) -->
+<!-- 아임웹 관리자 > 사이트 관리 > SEO > 헤더 코드 삽입 에 그대로 붙여넣기 -->
+<!-- ═══════════════════════════════════════════════ -->
+
+<!-- 1) 검색엔진 사이트 소유확인 -->
+<meta name="naver-site-verification" content="8a2453fe5112198eec537427d0fa76561de99d47">
+<meta name="google-site-verification" content="cOGwFmKAOamz1ud_JSRql2XeZ5_7Kpt2RhQdOycLWkw">
+
+<!-- 2) 검색로봇 수집 지시 (전 검색엔진) -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="Yeti" content="index, follow">
+<meta name="NaverBot" content="index, follow">
+<meta name="Googlebot" content="index, follow, max-image-preview:large">
+<meta name="bingbot" content="index, follow, max-image-preview:large">
+<meta name="Daum" content="index, follow">
+<meta name="Daumoa" content="index, follow">
+
+<!-- 3) 지역·전화 정보 -->
+<meta name="format-detection" content="telephone=yes">
+<meta name="geo.region" content="KR-41">
+<meta name="geo.placename" content="경기도 군포시">
+<meta name="revisit-after" content="1 days">
+
+<!-- 4) 소셜 공유(OG) 기본값 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="하나로퀵물류">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://1588-4130.com/uploads/6-7-12.png">
+
+<!-- 5) 업체 정보 구조화데이터 (네이버·구글 AI·지식스니펫용) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "하나로퀵물류",
+  "alternateName": ["하나로퀵서비스", "1588-4130 하나로퀵"],
+  "image": "https://1588-4130.com/uploads/6-7-12.png",
+  "telephone": "1588-4130",
+  "url": "https://1588-4130.com/",
+  "priceRange": "₩₩",
+  "openingHours": "Mo-Su 00:00-24:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "고산로 730 수성1차 201호",
+    "addressLocality": "군포시",
+    "addressRegion": "경기도",
+    "addressCountry": "KR"
+  },
+  "areaServed": ["서울", "경기", "인천", "전국"],
+  "description": "1588-4130 하나로퀵물류. 오토바이퀵·다마스·라보·1톤 용달·화물·이사·심부름을 24시간 연중무휴, 100% 기사 실명제로 제공하는 원스톱 퀵서비스."
+}
+</script>
+
+<!-- ※ 페이지별 제목(title)·설명(description)·대표주소(canonical)는 -->
+<!--   각 페이지의 아임웹 SEO 설정에서 개별 입력하세요. -->

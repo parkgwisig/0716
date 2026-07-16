@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하나로퀵물류 — 아임웹 이관 가이드</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:Pretendard,-apple-system,sans-serif; color:#1B1F27; background:#EDEBE5; line-height:1.7; -webkit-font-smoothing:antialiased; }
+  .page { max-width:840px; margin:0 auto; background:#fff; padding:56px 60px; }
+  h1 { font-size:32px; font-weight:800; letter-spacing:-.02em; margin:0 0 6px; }
+  .lead { color:#6B7080; font-size:16px; margin:0 0 8px; }
+  .tag { display:inline-block; background:#FF5A1F; color:#fff; font-weight:800; font-size:12px; padding:5px 12px; border-radius:100px; margin-bottom:20px; }
+  h2 { font-size:22px; font-weight:800; letter-spacing:-.01em; margin:44px 0 14px; padding-bottom:10px; border-bottom:2px solid #16223A; }
+  h3 { font-size:16.5px; font-weight:800; margin:26px 0 8px; color:#0F2C4D; }
+  p, li { font-size:14.5px; color:#2C313C; }
+  .step { display:flex; gap:12px; margin:10px 0; }
+  .num { flex:none; width:26px; height:26px; border-radius:50%; background:#0F2C4D; color:#fff; font-weight:800; font-size:13px; display:flex; align-items:center; justify-content:center; }
+  .box { background:#F6F5F0; border:1px solid #E4E1D8; border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .copy { font-family:ui-monospace,Menlo,monospace; font-size:13px; background:#0F2C4D; color:#E8EEF6; border-radius:10px; padding:14px 16px; margin:8px 0; white-space:pre-wrap; word-break:break-word; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:13.5px; }
+  th, td { border:1px solid #E0DDD4; padding:9px 12px; text-align:left; vertical-align:top; }
+  th { background:#16223A; color:#fff; font-weight:700; }
+  .swatch { display:inline-flex; align-items:center; gap:8px; margin:4px 14px 4px 0; font-size:13px; font-weight:700; }
+  .chip { width:22px; height:22px; border-radius:6px; border:1px solid rgba(0,0,0,.1); }
+  .note { background:#FBF3E7; border-left:4px solid #E0A73C; padding:12px 16px; border-radius:0 10px 10px 0; margin:14px 0; font-size:13.5px; }
+  .ok { color:#2C7A48; font-weight:700; }
+  .warn { color:#C0451A; font-weight:700; }
+  ul { padding-left:20px; }
+  @media print { body { background:#fff; } .page { padding:0; max-width:none; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <span class="tag">IMWEB 이관 가이드</span>
+  <h1>하나로퀵물류 — 아임웹으로 옮기기</h1>
+  <p class="lead">1588-4130 · 오토바이퀵 · 다마스 · 라보 · 1톤 용달 · 화물 · 이사</p>
+  <p style="font-size:14px;color:#6B7080;margin:14px 0 0;">아임웹은 자체 편집기라 기존 코드를 그대로 넣을 수 없습니다. 이 문서의 <strong>문구·SEO·색상·설정을 아임웹 관리자에 복사·붙여넣기</strong> 하면 지금 사이트와 동일한 구성으로 만들 수 있습니다. 위에서부터 순서대로 진행하세요.</p>
+
+  <h2>0. 시작 — 아임웹 세팅</h2>
+  <div class="step"><div class="num">1</div><div>imweb.me 가입 → <strong>새 사이트 만들기</strong> → 업종 "서비스/기타", 빈 템플릿 또는 심플한 원페이지 템플릿 선택</div></div>
+  <div class="step"><div class="num">2</div><div>사이트 제목 <strong>하나로퀵물류</strong>, 도메인 연결(가비아/후이즈에서 산 <strong>1588-4130.com</strong>을 아임웹 "도메인 설정"에 연결)</div></div>
+  <div class="step"><div class="num">3</div><div>글꼴: 아임웹 "디자인 설정 → 폰트"에서 <strong>Pretendard</strong> 또는 <strong>본고딕(Noto Sans KR)</strong> 선택</div></div>
+
+  <h2>1. 브랜드 색상 (디자인 설정에 입력)</h2>
+  <div>
+    <span class="swatch"><span class="chip" style="background:#FF5A1F;"></span>메인 오렌지 #FF5A1F</span>
+    <span class="swatch"><span class="chip" style="background:#0F2C4D;"></span>네이비 #0F2C4D</span>
+    <span class="swatch"><span class="chip" style="background:#4A9B3E;"></span>그린 #4A9B3E</span>
+    <span class="swatch"><span class="chip" style="background:#F5F4F0;"></span>배경 #F5F4F0</span>
+    <span class="swatch"><span class="chip" style="background:#16181F;"></span>본문 #16181F</span>
+  </div>
+  <p style="font-size:13.5px;color:#6B7080;">버튼·강조는 오렌지, 헤더·푸터·짙은 박스는 네이비, 요금/체크는 그린을 사용하세요.</p>
+
+  <h2>2. 페이지 구성</h2>
+  <table>
+    <tr><th>페이지</th><th>메뉴명</th><th>용도</th></tr>
+    <tr><td>메인(홈)</td><td>홈</td><td>종합 랜딩 — 전 서비스 소개</td></tr>
+    <tr><td>서비스 상세</td><td>오토바이퀵</td><td>긴급 서류·소형화물 (광고 소재 2)</td></tr>
+    <tr><td>서비스 상세</td><td>다마스·용달</td><td>화물·이사·납품 (광고 소재 3)</td></tr>
+    <tr><td>게시판</td><td>블로그</td><td>아임웹 "게시판" 기능으로 생성</td></tr>
+    <tr><td>정책</td><td>이용약관·개인정보</td><td>아임웹 기본 "약관" 기능 활용</td></tr>
+  </table>
+  <div class="note">아임웹은 <strong>회원가입·로그인·아이디/비번찾기·문의폼·게시판</strong>이 기본 내장이라, 직접 코드로 만들 필요가 없습니다. "회원 설정"과 "게시판 추가"에서 켜기만 하면 됩니다.</div>
+
+  <h2>3. 메인 페이지 — 섹션별 문구 (복사용)</h2>
+
+  <h3>① 상단 띠 / 헤더</h3>
+  <div class="copy">연중무휴 24시간 · 100% 기사 실명제 · 전국 1,000여 개 체인망 · 20년 배달전통
+대표번호 버튼: 📞 1588-4130  (링크: tel:1588-4130)
+회원가입 버튼 → 아임웹 회원가입 페이지 연결</div>
+
+  <h3>② 히어로 (첫 화면)</h3>
+  <div class="copy">배지: 전화 한 통이면 1분 내 실시간 견적
+제목: 서류 한 장부터 1톤 짐까지, 단 하나의 번호로.
+설명: 오토바이 퀵부터 다마스·라보·1톤 용달까지. 물품의 크기와 긴급도에 상관없이, 하나로퀵물류가 포인트 투 포인트로 빠르고 안전하게 배송합니다.
+버튼1: 📞 전화 접수 1588-4130  (tel:1588-4130)
+버튼2: 온라인 접수 →  (https://1588-4130.aiquick.kr/)
+지표: 24시간 연중무휴 / 1,000+ 전국 체인망 / 20년 배달전통</div>
+
+  <h3>③ 서비스 4종 (카드/갤러리 위젯)</h3>
+  <div class="copy">01 오토바이 퀵 — 서류·소형 화물을 도심 최속으로. 계약서·샘플·부품·약·열쇠·USB·명함·쇼핑백 등 긴급 퀵배달.  [가장 빠른 배송]
+02 다마스 · 라보 — 중소형 화물을 경제적으로. 박스 화물·소형가전·의류·식자재·판촉물·소형 이사짐.  [합리적인 요금]
+03 1톤 · 트럭 화물 — 부피 큰 화물·납품·이사. 가구·대형가전·냉장고·건자재·파레트·매장 납품.  [대형 화물 OK]
+04 예약·왕복 · 용달이사 — 정기·왕복·스케줄 배송. 매장 납품·쇼핑몰 물류·거래처 배송.  [정기 계약 가능]</div>
+
+  <h3>④ 기사 실명제 (신뢰 섹션)</h3>
+  <div class="copy">제목: 번호를 아는 기사에게 맡기세요.
+본문: 하나로퀵은 100% 기사 실명제로 운영됩니다. 배차된 기사의 이름과 연락처가 공개되어, 중요한 서류·고가 물품도 안심하고 맡길 수 있습니다.
+포인트 3: 실명·연락처 공개 / 안전 보상제도 / 실시간 위치 추적</div>
+
+  <h3>⑤ 이용 절차 (4단계)</h3>
+  <div class="copy">01 접수 — 전화·앱·웹으로 출발지, 도착지, 물품 정보를 알려주세요.
+02 실시간 견적 — 1분 내 확정 요금을 확인하고 바로 배송을 확정합니다.
+03 배차·이동 — 가장 가까운 기사가 배차되어 포인트 투 포인트로 이동.
+04 배송 완료 — 안전하게 도착. 위치 추적으로 전 과정을 확인.</div>
+
+  <h3>⑥ 요금표 (표 위젯)</h3>
+  <table>
+    <tr><th>차량</th><th>최소요금</th><th>기본거리</th><th>거리 추가</th><th>비고</th></tr>
+    <tr><td>오토바이 퀵</td><td>12,000원~</td><td>시내 단거리</td><td>km당 약 1,000원</td><td>서류·소형박스·열쇠</td></tr>
+    <tr><td>다마스</td><td>20,000원~</td><td>5km까지</td><td>1km당 1,500~2,000원</td><td>세금계산서 발급 가능</td></tr>
+    <tr><td>라보</td><td>20,000원~</td><td>5km까지</td><td>1km당 1,500~2,000원</td><td>적재함형 화물</td></tr>
+    <tr><td>1톤 용달</td><td>40,000원~</td><td>11km 이내 4만</td><td>26km 5만 / 36km 6만 / 46km 6.5만</td><td>윙바디·탑차·리프트 +2만</td></tr>
+    <tr><td>화물트럭(1.4톤~)</td><td>별도 협의</td><td>톤수별</td><td>톤수·지역별 상이</td><td>파렛트 기준 견적</td></tr>
+  </table>
+  <p style="font-size:13px;color:#6B7080;">변동 요소: 심야·주말·급송 할증 · 상하차 도움작업 추가 · 대기 30분 초과 시 대기료 · 장거리 톨비 별도</p>
+
+  <h3>⑦ FAQ (아임웹 "FAQ/아코디언" 위젯)</h3>
+  <div class="copy">Q. 접수하면 얼마나 빨리 배차되나요? → 1분 내 견적·즉시 배차, 도심 오토바이 퀵은 접수 즉시 출발.
+Q. 요금은 어떻게 책정되나요? → 차량·거리·중량·옵션에 따라. 접수 시 확정 요금 안내, 부가세 별도.
+Q. 기사 실명제란? → 배차 기사 이름·연락처 공개, 100% 실명제로 안심 배송.
+Q. 어떤 물품까지 가능한가요? → 서류부터 가전·가구·건자재·파레트까지 차량 맞춤 배차.
+Q. 운영시간·지역은? → 연중무휴 24시간, 전국 1,000여 개 체인망 당일배송.</div>
+
+  <h3>⑧ 고객센터 (아임웹 게시판/톡톡 연결)</h3>
+  <div class="copy">고객센터 퀵톡톡 버튼 → https://talk.naver.com/wcbi82
+공지사항·블로그 → 아임웹 "게시판" 기능으로 생성</div>
+
+  <h3>⑨ 하단 CTA</h3>
+  <div class="copy">제목: 지금 전화 한 통이면 1분 안에 배차됩니다.
+설명: 출발지·도착지 주소와 물품만 알려주세요. 실시간 견적, 확정 요금, 위치 추적까지 한 번에.
+대표번호: 1588-4130 (강조 표시)</div>
+
+  <h3>⑩ 푸터 (회사정보)</h3>
+  <div class="copy">1588-4130 하나로퀵물류 | 대표 박귀식 | 본사 경기도 군포시 고산로 730 수성1차 201호
+고객센터 1588-4130 | 이메일 31304@naver.com
+사업자등록번호 123-24-23772 | 통신판매업 제2012-경기군포-0075 | 화물주선사업번호 제2014-10호
+홈페이지 https://1588-4130.com/
+Copyright © 1588-4130 하나로퀵물류. All rights reserved.</div>
+
+  <h2>4. SEO 설정 (아임웹 "SEO/검색최적화" 메뉴)</h2>
+  <p>아임웹은 페이지마다 <strong>제목·설명·키워드</strong>를 입력하는 SEO 칸이 있습니다. 아래를 그대로 넣으세요.</p>
+
+  <h3>메인(홈)</h3>
+  <div class="copy">제목: 1588-4130 하나로퀵물류 | 오토바이퀵·다마스·라보·용달 24시간 빠른배송
+설명: 1588-4130 하나로퀵물류. 오토바이퀵, 다마스, 라보, 1톤 용달, 이사, 전화심부름까지 단 하나의 번호로. 실시간 견적·위치추적·100% 기사 실명제, 연중무휴 24시간 전국 배송.
+키워드: 퀵서비스, 오토바이퀵, 다마스, 라보, 1톤용달, 이사용달, 화물배송, 서류배송, 긴급퀵, 24시간퀵, 하나로퀵, 1588-4130</div>
+  <h3>오토바이퀵</h3>
+  <div class="copy">제목: 오토바이 퀵서비스 1588-4130 | 긴급 서류배송·소형화물 30분 당일배송
+설명: 계약서·법원서류·병원서류·샘플·약·열쇠 등 긴급 물품을 도심 최속으로 30분 당일배송. 실시간 견적·위치추적·기사 실명제, 연중무휴 24시간.
+키워드: 오토바이퀵, 긴급서류배송, 서류배송, 계약서배송, 소형화물, 당일배송, 30분배송, 1588-4130</div>
+  <h3>다마스·용달</h3>
+  <div class="copy">제목: 다마스·라보·1톤 용달 1588-4130 | 화물배송·이사·납품 당일 용달
+설명: 가구·대형가전·건자재·파레트·매장 납품·소규모 이사까지 차량 크기 맞춤 배차. 실시간 견적·세금계산서 발급, 연중무휴 24시간 전국 배송.
+키워드: 다마스, 라보, 1톤용달, 용달, 이사용달, 화물배송, 가구배송, 가전배송, 매장납품, 소규모이사, 1588-4130</div>
+
+  <div class="note"><strong>검색 등록 (필수):</strong> 아임웹 "SEO" 메뉴에서 <span class="ok">네이버 서치어드바이저</span>·<span class="ok">구글 서치콘솔</span> 사이트 인증 코드를 붙여넣고, 아임웹이 자동 생성하는 <strong>sitemap.xml</strong>을 각 검색엔진에 제출하세요. 아임웹은 사이트맵·robots를 자동 관리합니다.</div>
+
+  <h2>5. 이미지 (아임웹에 업로드)</h2>
+  <ul>
+    <li><strong>로고</strong> — 헤더에 업로드 (원형 초록 헤드셋 아이콘)</li>
+    <li><strong>대표 이미지</strong> — 히어로 우측 (기사 실명제 안내 이미지)</li>
+    <li><strong>차량 사진 4장</strong> — 오토바이 / 다마스·라보 / 1톤·트럭 / 용달 (실사 준비 권장)</li>
+    <li>각 이미지 <strong>대체텍스트(alt)</strong>에 "오토바이 퀵서비스 긴급배송" 처럼 키워드를 넣으면 이미지 검색 노출에 유리</li>
+  </ul>
+  <div class="note">이미지 파일은 지금 사이트의 <strong>uploads 폴더</strong>에 있습니다. 다운로드해서 아임웹에 그대로 업로드하세요.</div>
+
+  <h2>6. 기존 커스텀 기능 → 아임웹 대체</h2>
+  <table>
+    <tr><th>지금 기능</th><th>아임웹에서는</th></tr>
+    <tr><td>회원가입·로그인</td><td class="ok">기본 내장 (회원 설정에서 켜기)</td></tr>
+    <tr><td>아이디/비번 찾기</td><td class="ok">회원 기능에 기본 포함</td></tr>
+    <tr><td>관리자 편집 (admin.js)</td><td class="ok">아임웹 편집기 자체가 대체 — FTP 없이 편집·발행</td></tr>
+    <tr><td>공지·블로그</td><td class="ok">게시판 기능으로 생성</td></tr>
+    <tr><td>문의·접수폼</td><td class="ok">폼 위젯으로 이름·연락처·이메일 수집</td></tr>
+    <tr><td>SEO 도구·사이트맵</td><td class="ok">SEO 메뉴 + 자동 사이트맵</td></tr>
+    <tr><td>Firebase 서버 저장</td><td class="ok">불필요 — 아임웹이 서버·DB 제공</td></tr>
+    <tr><td>복사·우클릭 방지</td><td>아임웹 "코드 삽입"(유료 플랜)에서 스크립트로 추가 가능</td></tr>
+  </table>
+
+  <div class="note" style="border-color:#C0451A;background:#FBECE6;"><span class="warn">참고:</span> 아임웹 무료 플랜은 기능·용량·광고 제한이 있어, 회원·게시판·SEO·도메인 연결을 제대로 쓰려면 <strong>유료 플랜(프로 이상)</strong>이 필요합니다. 요금제는 아임웹 공식 사이트에서 확인하세요.</div>
+
+  <h2>7. 진행 순서 요약</h2>
+  <div class="step"><div class="num">1</div><div>아임웹 가입 → 사이트 생성 → 도메인(1588-4130.com) 연결</div></div>
+  <div class="step"><div class="num">2</div><div>디자인 설정: 색상 5종 + Pretendard 폰트</div></div>
+  <div class="step"><div class="num">3</div><div>메인 페이지: 위 ①~⑩ 섹션을 위젯으로 배치하고 문구 붙여넣기</div></div>
+  <div class="step"><div class="num">4</div><div>오토바이퀵·다마스용달 상세 페이지 생성</div></div>
+  <div class="step"><div class="num">5</div><div>회원·게시판·폼 기능 켜기</div></div>
+  <div class="step"><div class="num">6</div><div>SEO 메뉴에 페이지별 제목·설명·키워드 입력 + 네이버·구글 검색 등록</div></div>
+  <div class="step"><div class="num">7</div><div>이미지 업로드(uploads 폴더) + alt 입력 → 발행</div></div>
+
+  <p style="margin-top:40px;font-size:13px;color:#9A968A;text-align:center;">하나로퀵물류 1588-4130 · 아임웹 이관 가이드 · 이 문서를 인쇄(Ctrl+P)해 체크리스트로 사용하세요.</p>
+
+</div>
+</body>
+</html>

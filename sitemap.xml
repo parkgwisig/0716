@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 하나로퀵물류 사이트맵 · 사이트주소: https://1588-4130.com (www 없음) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- 랜딩페이지 1 · 메인(홈) — 종합 퀵서비스 -->
+  <url>
+    <loc>https://1588-4130.com/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://1588-4130.com/uploads/6-7-12.png</image:loc>
+      <image:title>기사실명제 하나로퀵 - 대표번호 1588-4130</image:title>
+      <image:caption>오토바이퀵·다마스·라보·1톤 용달·이사·전화심부름 24시간 전국 빠른배송</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://1588-4130.com/uploads/5-1-1-1-1-1-1-1-1-1-1.jpg</image:loc>
+      <image:title>하나로퀵물류 로고 - 24시간 퀵서비스 1588-4130</image:title>
+      <image:caption>전국 퀵서비스·화물·용달 배송대행 하나로퀵물류</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 랜딩페이지 2 · 오토바이퀵 — 긴급 서류·소형화물 (광고 소재) -->
+  <url>
+    <loc>https://1588-4130.com/quick.html</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1588-4130.com/uploads/6-7-12.png</image:loc>
+      <image:title>오토바이 퀵서비스 - 긴급 서류·소형화물 30분 당일배송</image:title>
+      <image:caption>계약서·법원서류·병원서류·샘플·약·열쇠 긴급 오토바이 퀵배송 1588-4130</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 랜딩페이지 3 · 다마스·라보·용달 — 화물·이사·납품 (광고 소재) -->
+  <url>
+    <loc>https://1588-4130.com/yongdal.html</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://1588-4130.com/uploads/6-7-12.png</image:loc>
+      <image:title>다마스·라보·1톤 용달 화물배송·이사</image:title>
+      <image:caption>가구·가전·건자재·파레트·납품·소규모 이사 용달·화물 배송 1588-4130</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 랜딩페이지 4 · 블로그 — 정보·후기·SEO 글쓰기 도우미 -->
+  <url>
+    <loc>https://1588-4130.com/blog.html</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 정책 페이지 · 개인정보처리방침 -->
+  <url>
+    <loc>https://1588-4130.com/privacy.html</loc>
+    <lastmod>2026-07-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- 정책 페이지 · 이용약관 -->
+  <url>
+    <loc>https://1588-4130.com/terms.html</loc>
+    <lastmod>2026-07-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+</urlset>

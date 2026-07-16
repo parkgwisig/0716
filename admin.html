@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>관리자 로그인 | 하나로퀵물류</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:Pretendard,-apple-system,sans-serif; background:#0F2C4D; color:#16181F; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; }
+  .box { background:#fff; border-radius:22px; width:100%; max-width:400px; padding:36px 30px; box-shadow:0 30px 80px -20px rgba(0,0,0,.5); }
+  .logo { width:52px;height:52px;border-radius:14px;background:#FF5A1F;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:24px;margin:0 auto 18px; }
+  h1 { font-size:22px; font-weight:800; text-align:center; margin:0 0 4px; }
+  p.sub { text-align:center; color:#6B7080; font-size:14px; margin:0 0 26px; }
+  label { display:block; font-size:13px; font-weight:700; color:#4B5060; margin-bottom:6px; }
+  input { width:100%; box-sizing:border-box; border:1.5px solid #E1DED5; border-radius:10px; padding:13px 14px; font-size:15px; font-family:inherit; margin-bottom:16px; outline:none; }
+  input:focus { border-color:#FF5A1F; }
+  button { width:100%; cursor:pointer; border:none; background:#FF5A1F; color:#fff; font-weight:800; font-size:16px; padding:14px; border-radius:12px; font-family:inherit; }
+  .msg { margin-top:14px; text-align:center; font-size:14px; font-weight:700; min-height:20px; }
+  .back { display:block; text-align:center; margin-top:20px; color:#7A7E8B; font-size:13px; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="logo">하</div>
+  <h1>관리자 보안 로그인</h1>
+  <p class="sub">하나로퀵물류 페이지 편집 관리자</p>
+  <form id="f" autocomplete="off">
+    <label id="idlabel">아이디</label>
+    <input id="id" type="text" placeholder="아이디" autocomplete="username">
+    <label>비밀번호</label>
+    <input id="pw" type="password" placeholder="비밀번호" autocomplete="current-password">
+    <button type="submit">로그인</button>
+  </form>
+  <div class="msg" id="msg"></div>
+  <a class="back" href="index.html">← 홈으로</a>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="admin.js"></script>
+<script>
+  if (window.HQAdmin && HQAdmin.isLoggedIn()) { location.href = "index.html"; }
+  var fbOn = window.HQAdmin && HQAdmin.firebaseEnabled && HQAdmin.firebaseEnabled();
+  // 아이디/비번 로그인은 항상 사용 가능. 이메일(@ 포함)을 입력하면 Firebase 이메일 로그인도 지원.
+  if (fbOn) {
+    document.getElementById("idlabel").textContent = "아이디 (또는 관리자 이메일)";
+    document.getElementById("id").placeholder = "p31304 또는 관리자 이메일";
+  }
+  var msg = document.getElementById("msg");
+  function goHome() { msg.style.color = "#2FA35B"; msg.textContent = "로그인 성공. 이동 중…"; setTimeout(function () { location.href = "index.html"; }, 700); }
+  function fail(t) { msg.style.color = "#D2410E"; msg.textContent = t || "아이디 또는 비밀번호가 올바르지 않습니다."; }
+  document.getElementById("f").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var idv = document.getElementById("id").value.trim();
+    var pwv = document.getElementById("pw").value;
+    // 1) 아이디/비번 로그인 우선 (항상 작동)
+    if (HQAdmin.login(idv, pwv)) { goHome(); return; }
+    // 2) 이메일 형태이고 Firebase가 켜져 있으면 이메일 로그인 시도
+    if (fbOn && idv.indexOf("@") !== -1) {
+      msg.style.color = "#6B7080"; msg.textContent = "인증 중…";
+      HQAdmin.loginEmail(idv, pwv, function (ok, err) { if (ok) goHome(); else fail(err); });
+      return;
+    }
+    fail();
+  });
+</script>
+</body>
+</html>
